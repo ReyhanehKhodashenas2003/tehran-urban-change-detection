@@ -1,0 +1,22 @@
+{
+    "task": "Task 3 - Radiometric Harmonization Outputs",
+    "date_created": "2026-12-13T21:51:09.602133",
+    "files_provided": {
+        "harmonized_image_2026": "aligned_Tehran22_S2_2026_July_20m_Harmonized.tif",
+        "common_valid_mask": "common_valid_mask.tif",
+        "config_file": "radiometric_config.json"
+    },
+    "bands_info": {
+        "band_order": [
+            "B2",
+            "B3",
+            "B4",
+            "B8",
+            "B11",
+            "B12"
+        ],
+        "total_bands": 6,
+        "scl_layer": "باند هفتم در تصاویر اصلی تسک 2 موجود بوده و در خروجی نهایی حذف شده است."
+    },
+    "notes_for_task_4": "برای مدل‌سازی، از تصویر Harmonized سال 2026 و ماسک معتبر مشترک استفاده شود. داده‌های سال 2017 به عنوان مرجع دست‌نخورده هستند."
+}
