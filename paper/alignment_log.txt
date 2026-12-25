@@ -1,0 +1,12 @@
+=== Alignment Log ===
+Date: 2026-12-02 21:56:56
+Operator: Soheil
+Target CRS: EPSG:32639
+NoData Value Applied: -9999.0
+------------------------------
+Success: Tehran22_S2_2017_July_10m_B2_B3_B4_B8.tif -> processed\aligned_Tehran22_S2_2017_July_10m_B2_B3_B4_B8.tif
+Success: Tehran22_S2_2017_July_20m_AllBands.tif -> processed\aligned_Tehran22_S2_2017_July_20m_AllBands.tif
+Success: Tehran22_S2_2026_July_10m_B2_B3_B4_B8.tif -> processed\aligned_Tehran22_S2_2026_July_10m_B2_B3_B4_B8.tif
+Success: Tehran22_S2_2026_July_20m_AllBands.tif -> processed\aligned_Tehran22_S2_2026_July_20m_AllBands.tif
+------------------------------
+Process Complete.
