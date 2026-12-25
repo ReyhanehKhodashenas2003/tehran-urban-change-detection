@@ -1,0 +1,44 @@
+{
+    "transform_type": "affine",
+    "target_crs": "EPSG:32639",
+    "tool": "rasterio",
+    "operator": "Soheil",
+    "processed_files": [
+        {
+            "input": "Tehran22_S2_2017_July_10m_B2_B3_B4_B8.tif",
+            "output": "processed\\aligned_Tehran22_S2_2017_July_10m_B2_B3_B4_B8.tif",
+            "resolution_m": 10,
+            "bands": "B2, B3, B4, B8",
+            "resampling_spectral": "bilinear",
+            "resampling_SCL": "N/A",
+            "nodata": -9999.0
+        },
+        {
+            "input": "Tehran22_S2_2017_July_20m_AllBands.tif",
+            "output": "processed\\aligned_Tehran22_S2_2017_July_20m_AllBands.tif",
+            "resolution_m": 20,
+            "bands": "B11, B8, B4, B3, B2, B12, SCL",
+            "resampling_spectral": "bilinear",
+            "resampling_SCL": "nearest",
+            "nodata": -9999.0
+        },
+        {
+            "input": "Tehran22_S2_2026_July_10m_B2_B3_B4_B8.tif",
+            "output": "processed\\aligned_Tehran22_S2_2026_July_10m_B2_B3_B4_B8.tif",
+            "resolution_m": 10,
+            "bands": "B2, B3, B4, B8",
+            "resampling_spectral": "bilinear",
+            "resampling_SCL": "N/A",
+            "nodata": -9999.0
+        },
+        {
+            "input": "Tehran22_S2_2026_July_20m_AllBands.tif",
+            "output": "processed\\aligned_Tehran22_S2_2026_July_20m_AllBands.tif",
+            "resolution_m": 20,
+            "bands": "B11, B8, B4, B3, B2, B12, SCL",
+            "resampling_spectral": "bilinear",
+            "resampling_SCL": "nearest",
+            "nodata": -9999.0
+        }
+    ]
+}
