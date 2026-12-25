@@ -1,0 +1,53 @@
+{
+  "task": "Task 3 - Phase 4: Rasterization QC",
+  "reference_grid": "aligned_Tehran22_S2_2017_July_20m_AllBands.tif",
+  "labels_vector": "reference_labels.gpkg",
+  "reference_crs": "EPSG:32639",
+  "reference_shape": [
+    367,
+    972
+  ],
+  "reference_bounds": [
+    506940.0,
+    3952240.0,
+    526380.0,
+    3959580.0
+  ],
+  "reference_transform": [
+    20.0,
+    0.0,
+    506940.0,
+    0.0,
+    -20.0,
+    3959580.0
+  ],
+  "label_column_used": "class_id",
+  "label_value_counts_input": {
+    "255": 15
+  },
+  "resampling_method": "nearest",
+  "change_mask_stats": {
+    "0": {
+      "count": 356724,
+      "percent": 100.0
+    }
+  },
+  "ignore_mask_stats": {
+    "0": {
+      "count": 109558,
+      "percent": 30.7123
+    },
+    "255": {
+      "count": 247166,
+      "percent": 69.2877
+    }
+  },
+  "checks": {
+    "crs_aligned": true,
+    "no_bilinear_used": true,
+    "ignore_value_present": true,
+    "change_value_present": false,
+    "no_unexpected_nodata": true,
+    "note": "در نسخه فعلی reference_labels.gpkg هیچ پلیگونی با class_id=1 وجود ندارد؛ بنابراین ماسک تغییر تماماً صفر است و این تصمیم در گزارش ثبت می‌شود."
+  }
+}
