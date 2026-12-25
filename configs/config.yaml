@@ -1,0 +1,17 @@
+paths:
+  reference_grid: "aligned_Tehran22_S2_2017_July_20m_AllBands.tif"
+  labels_vector: "reference_labels.gpkg"
+  common_mask: "common_valid_mask.tif"
+  existing_ignore_mask: "reference_ignore_mask.tif"
+  aoi: ""
+  output_dir: "Final_Result"
+  output_change_mask: "Final_Result/reference_change_mask.tif"
+  output_ignore_mask: "Final_Result/reference_ignore_mask.tif"
+  output_qc: "Final_Result/rasterization_QC.json"
+
+rasterization:
+  label_column: "class_id"
+  change_value: 1
+  no_change_value: 0
+  ignore_value: 255
+  resampling: "nearest"
